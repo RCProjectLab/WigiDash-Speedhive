@@ -1,0 +1,40 @@
+MSV Speedhive 1.4  |  Freie Streckenwahl
+
+Windows: Alte Anzeige schließen, ZIP in einen neuen Ordner entpacken und MSV-Speedhive.exe starten.
+Oben die Strecken-ID oder einen Link wie https://speedhive.mylaps.com/practice/52032148
+einfügen und Übernehmen anklicken oder Enter drücken. MSV-Standard setzt die ID auf 52032148 zurück.
+Die ID muss zu einer Speedhive-Practice-Strecke gehören. Numerische IDs werden beim Übernehmen
+gespeichert, auch wenn der Dienst gerade keine Daten liefert. Bei einer falschen ID erneut ändern.
+
+WigiDash: Manager komplett beenden, auch im Infobereich. WigiDash-installieren.cmd starten.
+Bei einer bestehenden Installation wird die alte DLL vor dem Update unter
+%LOCALAPPDATA%\MSV-Speedhive\Backup gesichert. Manager starten, MSV Speedhive auswählen,
+in den Widget-Einstellungen die ID eintragen und Übernehmen anklicken.
+Die Windows-App und jedes einzelne Widget speichern ihre Auswahl getrennt pro Windows-Benutzer
+unter %LOCALAPPDATA%\MSV-Speedhive. Für eine zweite Strecke eine weitere 5×4-Seite verwenden.
+Der Trainingstag richtet sich weiterhin nach deutscher Zeit.
+
+Windows 10/11 mit .NET Framework 4.8.
+MSV-Speedhive.exe öffnet die Windows-Anzeige mit direktem Internetabruf.
+Demo.cmd zeigt ausschließlich Beispieldaten. Keine Verbindung zum ESP32 erforderlich.
+Die Programme sind lokal erstellt und nicht digital signiert.
+
+WigiDash Manager 1.2.9519.34181 vollständig beenden, auch im Infobereich.
+WigiDash-installieren.cmd ausführen. Zielordner:
+%APPDATA%\G.SKILL\WigiDashManager\Widgets
+Manager öffnen und MSV Speedhive im Format 5×4 auf eine leere Seite ziehen.
+Zum Entfernen Widget aus dem Layout nehmen, Manager beenden und ausschließlich den Ordner
+6B76510F-74AF-48DE-8EE8-2F6018B0BD79 aus Widgets entfernen.
+
+Auf BEST, AVG oder RUNDEN tippen. Alternativ unten in der Mitte wechseln.
+Die Pfeile blättern. Fahrer öffnen die Details. Erneut tippen führt zurück.
+Lila markiert die schnellste Runde, Grün die beste Durchschnittszeit.
+Δ P1 bezieht sich bei jeder Sortierung auf den besten AVG. Zeiten in Sekunden.
+Die Uhr zeigt den letzten Datenabruf, das Datum den Trainingstag. ONLINE/ACTIVE ist der Streckenstatus.
+Bei Fehlern können alte Werte stehen bleiben. Bei Teilabrufen kann P1 unvollständig sein.
+Alle 30 Sekunden, ohne überlappende Abrufe. Nur der jüngste Starttag (Deutschland) der letzten
+30 Aktivitäten. Ältere Fahrten desselben Tages können fehlen. Gruppierung primär nach Chip,
+AVG nach Rundenzahl gewichtet. Aktivitäten sind keine einzelnen Stints.
+Datenquelle practice-api.speedhive.com. Aktuelle API und reales Panel noch nicht verifiziert.
+Quellcode liegt unter Source. Zum Neubau Build.ps1 aus diesem Unterordner ausführen.
+
